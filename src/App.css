@@ -68,6 +68,9 @@ h2 { margin: 0 0 10px; color: #f5d08a; font-size: 1.5rem; }
 .terms a, .footer a { color: #ffd873; }
 .closing .terms { text-align: center; }
 
+/* Free checklist signup */
+.signup .ml-embedded { max-width: 520px; margin-top: 12px; min-height: 120px; }
+
 /* FAQ */
 .faq-item { max-width: 760px; margin: 18px 0 0; }
 .faq-item h3 { margin: 0 0 4px; color: #ffd873; font-size: 1.1rem; }

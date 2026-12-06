@@ -1,3 +1,4 @@
+import { useEffect } from 'react';
 import './App.css';
 
 const PRICE = '$14.99';
@@ -29,6 +30,30 @@ const FAQS = [
     a: `Read the topics above, and if you're still not sure, email ${EMAIL} with your question. Dee replies personally. Because it's an instant digital download, all sales are final.`,
   },
 ];
+
+// Free checklist signup (MailerLite). The script loads after the page is on screen,
+// so it finds the form box and fills it in.
+function ChecklistSignup() {
+  useEffect(() => {
+    if (window.ml) return;
+    (function (w, d, e, u, f, l, n) {
+      w[f] = w[f] || function () { (w[f].q = w[f].q || []).push(arguments); };
+      l = d.createElement(e); l.async = 1; l.src = u;
+      n = d.getElementsByTagName(e)[0]; n.parentNode.insertBefore(l, n);
+    })(window, document, 'script', 'https://assets.mailerlite.com/js/universal.js', 'ml');
+    window.ml('account', '2851412');
+  }, []);
+  return (
+    <section className="details signup" id="free-checklist">
+      <h2>Free: The New Year Money Reset Checklist</h2>
+      <p>
+        A one-page, 7-step checklist to get clear on your money in about an hour. Enter your email
+        and it comes straight to your inbox.
+      </p>
+      <div className="ml-embedded" data-form="azRI5k"></div>
+    </section>
+  );
+}
 
 function BuyButton() {
   return (
@@ -114,6 +139,8 @@ function App() {
             anyone ready to move from living paycheck to paycheck toward financial freedom.
           </p>
         </section>
+
+        <ChecklistSignup />
 
         <section className="author">
           <h2>About the Author</h2>
