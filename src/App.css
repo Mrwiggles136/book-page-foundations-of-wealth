@@ -63,6 +63,19 @@ h2 { margin: 0 0 10px; color: #f5d08a; font-size: 1.5rem; }
   border-top: 1px solid rgba(255, 216, 115, 0.1);
 }
 
+/* Terms under the buy button */
+.terms { margin: 0; max-width: 420px; color: #b9a983; font-size: 0.85rem; line-height: 1.5; }
+.terms a, .footer a { color: #ffd873; }
+.closing .terms { text-align: center; }
+
+/* FAQ */
+.faq-item { max-width: 760px; margin: 18px 0 0; }
+.faq-item h3 { margin: 0 0 4px; color: #ffd873; font-size: 1.1rem; }
+
+/* Footer disclaimer */
+.footer p { max-width: 820px; margin: 0 auto 10px; }
+.footer .disclaimer { font-size: 0.8rem; line-height: 1.55; }
+
 /* Phones and small tablets */
 @media (max-width: 820px) {
   .page { padding: 28px 16px 24px; }
@@ -72,4 +85,5 @@ h2 { margin: 0 0 10px; color: #f5d08a; font-size: 1.5rem; }
   .buy { align-items: stretch; width: 100%; }
   .btn { text-align: center; }
   .download { text-align: center; }
+  .terms { text-align: center; max-width: none; }
 }

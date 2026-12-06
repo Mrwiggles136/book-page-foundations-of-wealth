@@ -5,6 +5,30 @@ const BUY_URL =
   process.env.REACT_APP_DOWNLOAD_URL ||
   'https://www.paypal.com/ncp/payment/MBDYH2EYWKPCL';
 const IMG = process.env.PUBLIC_URL;
+const EMAIL = 'organicly.us@gmail.com';
+
+const FAQS = [
+  {
+    q: 'What do I get?',
+    a: 'Foundations of Wealth is a digital ebook. There is nothing shipped: you download it right after you pay.',
+  },
+  {
+    q: 'How do I get it after I pay?',
+    a: `You pay securely through PayPal with the Buy Now button. Right after payment, you're taken to a page where you can download the book. If the download doesn't arrive or won't open, email ${EMAIL} and we'll send it again right away.`,
+  },
+  {
+    q: 'Who is this book for?',
+    a: "Personal finance beginners who want a clear, practical plan: people just starting to save, families planning for the future, and anyone living paycheck to paycheck who's ready to change that. If you already manage a detailed investment portfolio, this book is probably too basic for you.",
+  },
+  {
+    q: 'Is this financial advice?',
+    a: "No. This book is general financial education. It doesn't know your income, debts, goals or situation, so it can't tell you what's right for you specifically. The author is not a licensed financial advisor. For decisions about investing, taxes, insurance or legal matters, talk to a licensed professional.",
+  },
+  {
+    q: "How do I know it's right for me before I buy?",
+    a: `Read the topics above, and if you're still not sure, email ${EMAIL} with your question. Dee replies personally. Because it's an instant digital download, all sales are final.`,
+  },
+];
 
 function BuyButton() {
   return (
@@ -15,6 +39,10 @@ function BuyButton() {
       <a href={BUY_URL} target="_blank" rel="noopener noreferrer" className="download">
         Digital download · Instant access
       </a>
+      <p className="terms">
+        You're taken to a download page right after payment. All sales are final.
+        Download trouble? Email <a href={`mailto:${EMAIL}`}>{EMAIL}</a> and we'll resend it.
+      </p>
     </div>
   );
 }
@@ -95,13 +123,37 @@ function App() {
           </p>
         </section>
 
+        <section className="details faq">
+          <h2>Frequently Asked Questions</h2>
+          {FAQS.map(({ q, a }) => (
+            <div className="faq-item" key={q}>
+              <h3>{q}</h3>
+              <p>{a}</p>
+            </div>
+          ))}
+        </section>
+
         <section className="closing">
           <h2>Take Control of Your Financial Future Today</h2>
           <BuyButton />
         </section>
       </main>
 
-      <footer className="footer">© {new Date().getFullYear()} Dee Gee · Foundations of Wealth</footer>
+      <footer className="footer">
+        <p className="disclaimer">
+          <strong>Disclaimer:</strong> Foundations of Wealth and everything on this page are for
+          general educational purposes only. They are not financial, investment, tax or legal
+          advice, and they don't take your personal situation into account. The author is not a
+          licensed financial advisor. Every financial decision involves risk, including the possible
+          loss of money, and no particular result is promised or guaranteed. Before making decisions
+          about investing, debt, insurance, taxes or estate planning, consider speaking with a
+          licensed professional who can look at your full situation.
+        </p>
+        <p>
+          Questions? <a href={`mailto:${EMAIL}`}>{EMAIL}</a> · P.O. Box 34675, Milwaukee, WI 53223
+        </p>
+        <p>© {new Date().getFullYear()} Dee Gee · Foundations of Wealth</p>
+      </footer>
     </div>
   );
 }
