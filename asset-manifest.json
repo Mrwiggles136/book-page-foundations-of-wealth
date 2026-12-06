@@ -1,15 +1,15 @@
 {
   "files": {
-    "main.css": "/book-page-foundations-of-wealth/static/css/main.0db717fd.css",
-    "main.js": "/book-page-foundations-of-wealth/static/js/main.fa0ee632.js",
+    "main.css": "/book-page-foundations-of-wealth/static/css/main.7eeb7100.css",
+    "main.js": "/book-page-foundations-of-wealth/static/js/main.8e638c14.js",
     "static/js/453.dca33a62.chunk.js": "/book-page-foundations-of-wealth/static/js/453.dca33a62.chunk.js",
     "index.html": "/book-page-foundations-of-wealth/index.html",
-    "main.0db717fd.css.map": "/book-page-foundations-of-wealth/static/css/main.0db717fd.css.map",
-    "main.fa0ee632.js.map": "/book-page-foundations-of-wealth/static/js/main.fa0ee632.js.map",
+    "main.7eeb7100.css.map": "/book-page-foundations-of-wealth/static/css/main.7eeb7100.css.map",
+    "main.8e638c14.js.map": "/book-page-foundations-of-wealth/static/js/main.8e638c14.js.map",
     "453.dca33a62.chunk.js.map": "/book-page-foundations-of-wealth/static/js/453.dca33a62.chunk.js.map"
   },
   "entrypoints": [
-    "static/css/main.0db717fd.css",
-    "static/js/main.fa0ee632.js"
+    "static/css/main.7eeb7100.css",
+    "static/js/main.8e638c14.js"
   ]
 }
