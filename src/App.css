@@ -10,7 +10,7 @@
 
 /* Hero */
 .hero { display: flex; gap: 48px; align-items: center; }
-.cover { flex: 0 0 52%; }
+.cover { flex: 0 0 38%; max-width: 400px; }
 .cover picture { display: block; }
 .cover img {
   display: block; width: 100%; height: auto; border-radius: 8px;
@@ -83,7 +83,7 @@ h2 { margin: 0 0 10px; color: #f5d08a; font-size: 1.5rem; }
 @media (max-width: 820px) {
   .page { padding: 28px 16px 24px; }
   .hero { flex-direction: column; gap: 28px; }
-  .cover { flex-basis: auto; width: 100%; }
+  .cover { flex-basis: auto; width: 100%; max-width: 340px; margin: 0 auto; }
   h1 { font-size: 2.1rem; }
   .buy { align-items: stretch; width: 100%; }
   .btn { text-align: center; }

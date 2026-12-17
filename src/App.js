@@ -81,15 +81,15 @@ function App() {
             <picture>
               <source
                 type="image/webp"
-                srcSet={`${IMG}/foundations-of-wealth-cover-760.webp 760w, ${IMG}/foundations-of-wealth-cover-1200.webp 1200w`}
-                sizes="(max-width: 820px) 100vw, 560px"
+                srcSet={`${IMG}/foundations-of-wealth-cover-2e-500.webp 500w, ${IMG}/foundations-of-wealth-cover-2e-800.webp 800w`}
+                sizes="(max-width: 820px) 80vw, 400px"
               />
               <img
-                src={`${IMG}/foundations-of-wealth-cover-1200.jpg`}
-                width="1200"
-                height="800"
+                src={`${IMG}/foundations-of-wealth-cover-2e-800.jpg`}
+                width="800"
+                height="1280"
                 fetchpriority="high"
-                alt="Foundations of Wealth by Dee Gee: book cover with gold coins and a rising arrow, front, spine and back"
+                alt="Foundations of Wealth by Dee Gee: book cover with a rising gold bar chart"
               />
             </picture>
           </div>
